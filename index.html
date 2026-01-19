@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سعد للكهرباء الصناعية | Saad Industrial Electricity</title>
+    <meta name="description" content="حلول متكاملة في الكهرباء الصناعية والطاقة الشمسية والتقنيات الحديثة - Complete Industrial Electrical, Solar Energy & Technology Solutions in Lebanon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title" data-ar="سعد للكهرباء" data-en="Saad">سعد للكهرباء</span>
+                    <span class="logo-subtitle" data-ar="الصناعية" data-en="Industrial Electricity">الصناعية</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="#services" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="#about" class="nav-link" data-ar="من نحن" data-en="About">من نحن</a>
+                <a href="#projects" class="nav-link" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+                <a href="#contact" class="nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+            </div>
+
+            <!-- Right Side -->
+            <div class="nav-right">
+                <button class="lang-toggle" id="langToggle">EN</button>
+                <a href="tel:+96170748154" class="btn btn-accent btn-sm nav-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="close-icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden" id="mobileMenu">
+            <a href="#home" class="mobile-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+            <a href="#services" class="mobile-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+            <a href="#about" class="mobile-link" data-ar="من نحن" data-en="About">من نحن</a>
+            <a href="#projects" class="mobile-link" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+            <a href="#contact" class="mobile-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+            <div class="mobile-menu-footer">
+                <button class="lang-toggle-mobile" id="langToggleMobile">English</button>
+                <a href="tel:+96170748154" class="btn btn-accent">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-pattern"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+                <span data-ar="حلول طاقة متكاملة" data-en="Complete Energy Solutions">حلول طاقة متكاملة</span>
+            </div>
+
+            <h1 class="hero-headline animate-fade-in delay-1" data-ar="حلول متكاملة في الكهرباء الصناعية والطاقة والتقنيات الحديثة" data-en="Complete Industrial Electrical, Energy & Technology Solutions">
+                حلول متكاملة في الكهرباء الصناعية والطاقة والتقنيات الحديثة
+            </h1>
+
+            <p class="hero-subheadline animate-fade-in delay-2" data-ar="خبرة، جودة، ودعم هندسي موثوق" data-en="Reliable engineering, power, and technology services">
+                خبرة، جودة، ودعم هندسي موثوق
+            </p>
+
+            <div class="hero-buttons animate-fade-in delay-3">
+                <a href="tel:+96170748154" class="btn btn-accent btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                </a>
+                <a href="#services" class="btn btn-outline btn-lg">
+                    <span data-ar="خدماتنا" data-en="Our Services">خدماتنا</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="hero-trust animate-fade-in delay-4">
+                <div class="trust-rating">
+                    <div class="stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" class="star-half"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <div class="rating-info">
+                        <span class="rating-value">4.7</span>
+                        <span class="rating-label" data-ar="تقييم جوجل" data-en="Google Rating">تقييم جوجل</span>
+                    </div>
+                </div>
+                <div class="trust-badge">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span data-ar="خبرة في الصيانة، التركيب، والمشاريع المتكاملة" data-en="Expertise in maintenance, installation, and integrated projects">خبرة في الصيانة، التركيب، والمشاريع المتكاملة</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="services-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h2>
+                <p data-ar="حلول شاملة لجميع احتياجاتك الصناعية والتقنية" data-en="Comprehensive solutions for all your industrial and technical needs">حلول شاملة لجميع احتياجاتك الصناعية والتقنية</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Electronics -->
+                <div class="service-card" data-color="blue">
+                    <div class="service-icon blue">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                            <rect x="9" y="9" width="6" height="6"></rect>
+                            <line x1="9" y1="1" x2="9" y2="4"></line>
+                            <line x1="15" y1="1" x2="15" y2="4"></line>
+                            <line x1="9" y1="20" x2="9" y2="23"></line>
+                            <line x1="15" y1="20" x2="15" y2="23"></line>
+                            <line x1="20" y1="9" x2="23" y2="9"></line>
+                            <line x1="20" y1="14" x2="23" y2="14"></line>
+                            <line x1="1" y1="9" x2="4" y2="9"></line>
+                            <line x1="1" y1="14" x2="4" y2="14"></line>
+                        </svg>
+                    </div>
+                    <h3 data-ar="خدمات الإلكترونيات الصناعية" data-en="Industrial Electronics Services">خدمات الإلكترونيات الصناعية</h3>
+                    <p data-ar="إصلاح وتصنيع UPS، APS، AVR، الشواحن، الصيانة الصناعية والتشخيص" data-en="Repair & manufacturing of UPS, APS, AVR, Chargers, Industrial maintenance & diagnostics">إصلاح وتصنيع UPS، APS، AVR، الشواحن، الصيانة الصناعية والتشخيص</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="service-card" data-color="orange">
+                    <div class="service-icon orange">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2z"></path>
+                            <path d="M14 9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2z"></path>
+                            <path d="M4 9v12"></path>
+                            <path d="M14 9v12"></path>
+                        </svg>
+                    </div>
+                    <h3 data-ar="الإكسسوارات والمستلزمات الكهربائية" data-en="Accessories & Electrical Supplies">الإكسسوارات والمستلزمات الكهربائية</h3>
+                    <p data-ar="أسلاك، كابلات، قواطع كهربائية، بطاريات، ومكونات كهربائية" data-en="Wires & cables, circuit breakers, batteries, electrical components & accessories">أسلاك، كابلات، قواطع كهربائية، بطاريات، ومكونات كهربائية</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Solar -->
+                <div class="service-card" data-color="yellow">
+                    <div class="service-icon yellow">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </div>
+                    <h3 data-ar="أنظمة الطاقة الشمسية" data-en="Solar Panels & Systems">أنظمة الطاقة الشمسية</h3>
+                    <p data-ar="توريد الألواح الشمسية، تركيب الأنظمة الكاملة، مشاريع سكنية وصناعية" data-en="Solar panels supply, full system installation, residential & industrial projects">توريد الألواح الشمسية، تركيب الأنظمة الكاملة، مشاريع سكنية وصناعية</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Solar Projects -->
+                <div class="service-card" data-color="green">
+                    <div class="service-icon green">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="6" width="18" height="12" rx="2" ry="2"></rect>
+                            <line x1="23" y1="13" x2="23" y2="11"></line>
+                        </svg>
+                    </div>
+                    <h3 data-ar="مشاريع طاقة شمسية متكاملة" data-en="Full Solar Projects">مشاريع طاقة شمسية متكاملة</h3>
+                    <p data-ar="تصميم، تركيب، تشغيل، دعم وصيانة" data-en="Design, installation, commissioning, support & maintenance">تصميم، تركيب، تشغيل، دعم وصيانة</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Security -->
+                <div class="service-card" data-color="red">
+                    <div class="service-icon red">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3 data-ar="أنظمة كاميرات المراقبة" data-en="Security Camera Systems">أنظمة كاميرات المراقبة</h3>
+                    <p data-ar="تركيب CCTV، أمن الأعمال والمنازل، المراقبة والصيانة" data-en="CCTV installation, business & home security, monitoring & maintenance">تركيب CCTV، أمن الأعمال والمنازل، المراقبة والصيانة</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Earthing -->
+                <div class="service-card" data-color="slate">
+                    <div class="service-icon slate">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="5" r="3"></circle>
+                            <line x1="12" y1="22" x2="12" y2="8"></line>
+                            <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
+                        </svg>
+                    </div>
+                    <h3 data-ar="أنظمة التأريض" data-en="Earthing Systems">أنظمة التأريض</h3>
+                    <p data-ar="حلول التأريض الكهربائي، الامتثال الصناعي والسلامة، الحماية من الصواعق" data-en="Electrical grounding solutions, industrial & safety compliance, surge protection">حلول التأريض الكهربائي، الامتثال الصناعي والسلامة، الحماية من الصواعق</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Software -->
+                <div class="service-card" data-color="purple">
+                    <div class="service-icon purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-ar="تطوير البرمجيات" data-en="Software Development">تطوير البرمجيات</h3>
+                    <p data-ar="تطوير الويب، تطبيقات الهاتف، أنظمة الخلفية، حلول الذكاء الاصطناعي" data-en="Web development, mobile applications, backend systems, AI solutions">تطوير الويب، تطبيقات الهاتف، أنظمة الخلفية، حلول الذكاء الاصطناعي</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Engineering -->
+                <div class="service-card" data-color="cyan">
+                    <div class="service-icon cyan">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <h3 data-ar="الدعم والإرشاد الهندسي" data-en="Engineering Guidance & Support">الدعم والإرشاد الهندسي</h3>
+                    <p data-ar="مشاريع التخرج، استشارات تقنية، دعم التنفيذ العملي، التوجيه الهندسي" data-en="Final Year Projects, technical consultations, practical implementation, mentoring">مشاريع التخرج، استشارات تقنية، دعم التنفيذ العملي، التوجيه الهندسي</p>
+                    <div class="service-arrow">
+                        <span data-ar="المزيد" data-en="Learn more">المزيد</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-gradient"></div>
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 data-ar="من نحن" data-en="About Us">من نحن</h2>
+                    <p class="about-desc" data-ar="مؤسسة متخصصة في الكهرباء الصناعية، الطاقة الشمسية، الأنظمة الذكية، والدعم الهندسي. نركز على الجودة، الدقة، وخدمة العملاء." data-en="A professional company specializing in industrial electrical systems, solar energy solutions, security & smart systems, and engineering support and guidance.">
+                        مؤسسة متخصصة في الكهرباء الصناعية، الطاقة الشمسية، الأنظمة الذكية، والدعم الهندسي. نركز على الجودة، الدقة، وخدمة العملاء.
+                    </p>
+
+                    <ul class="features-list" id="featuresList">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span data-ar="الكهرباء الصناعية" data-en="Industrial Electrical">الكهرباء الصناعية</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span data-ar="الطاقة الشمسية" data-en="Solar Energy">الطاقة الشمسية</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span data-ar="الأنظمة الذكية" data-en="Smart Systems">الأنظمة الذكية</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span data-ar="الدعم الهندسي" data-en="Engineering Support">الدعم الهندسي</span>
+                        </li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-accent" data-ar="اعرف المزيد" data-en="Learn More">اعرف المزيد</a>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </svg>
+                        </div>
+                        <div class="stat-value">20+</div>
+                        <div class="stat-label" data-ar="سنوات الخبرة" data-en="Years Experience">سنوات الخبرة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-value">200+</div>
+                        <div class="stat-label" data-ar="مشروع منجز" data-en="Projects Done">مشروع منجز</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-value">150+</div>
+                        <div class="stat-label" data-ar="عميل راضٍ" data-en="Happy Clients">عميل راضٍ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-ar="المشاريع والحلول" data-en="Projects & Solutions">المشاريع والحلول</h2>
+                <p data-ar="نماذج من أعمالنا المتميزة" data-en="Showcasing our outstanding work">نماذج من أعمالنا المتميزة</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Solar Projects -->
+                <div class="project-category">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <line x1="12" y1="1" x2="12" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="23"></line>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                <line x1="1" y1="12" x2="3" y2="12"></line>
+                                <line x1="21" y1="12" x2="23" y2="12"></line>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                            </svg>
+                        </div>
+                        <h3 data-ar="مشاريع الطاقة الشمسية" data-en="Solar Energy Projects">مشاريع الطاقة الشمسية</h3>
+                    </div>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h4 data-ar="نظام شمسي سكني - 10 كيلوواط" data-en="Residential Solar System - 10kW">نظام شمسي سكني - 10 كيلوواط</h4>
+                            <p data-ar="تركيب كامل مع بطاريات تخزين" data-en="Complete installation with battery storage">تركيب كامل مع بطاريات تخزين</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="مصنع صناعي - 50 كيلوواط" data-en="Industrial Factory - 50kW">مصنع صناعي - 50 كيلوواط</h4>
+                            <p data-ar="نظام متصل بالشبكة مع مراقبة ذكية" data-en="Grid-tied system with smart monitoring">نظام متصل بالشبكة مع مراقبة ذكية</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="مزرعة زراعية - 25 كيلوواط" data-en="Agricultural Farm - 25kW">مزرعة زراعية - 25 كيلوواط</h4>
+                            <p data-ar="نظام ري يعمل بالطاقة الشمسية" data-en="Solar-powered irrigation system">نظام ري يعمل بالطاقة الشمسية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Electrical Projects -->
+                <div class="project-category">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3 data-ar="الأنظمة الكهربائية" data-en="Electrical Systems">الأنظمة الكهربائية</h3>
+                    </div>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h4 data-ar="تحديث مصنع" data-en="Factory Upgrade">تحديث مصنع</h4>
+                            <p data-ar="تجديد كامل للوحة الكهربائية الرئيسية" data-en="Complete main electrical panel renovation">تجديد كامل للوحة الكهربائية الرئيسية</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="نظام UPS صناعي" data-en="Industrial UPS System">نظام UPS صناعي</h4>
+                            <p data-ar="تركيب نظام طاقة احتياطية 100 كيلوفولت أمبير" data-en="100kVA backup power installation">تركيب نظام طاقة احتياطية 100 كيلوفولت أمبير</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="نظام تأريض" data-en="Earthing System">نظام تأريض</h4>
+                            <p data-ar="حماية شاملة من الصواعق" data-en="Comprehensive surge protection installation">حماية شاملة من الصواعق</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Projects -->
+                <div class="project-category">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                <circle cx="12" cy="13" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 data-ar="أنظمة الأمان" data-en="Security Systems">أنظمة الأمان</h3>
+                    </div>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h4 data-ar="مستودع تجاري" data-en="Commercial Warehouse">مستودع تجاري</h4>
+                            <p data-ar="24 كاميرا مراقبة مع تسجيل متواصل" data-en="24 CCTV cameras with continuous recording">24 كاميرا مراقبة مع تسجيل متواصل</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="مجمع سكني" data-en="Residential Complex">مجمع سكني</h4>
+                            <p data-ar="نظام أمان متكامل مع تحكم بالوصول" data-en="Integrated security with access control">نظام أمان متكامل مع تحكم بالوصول</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="متجر تجزئة" data-en="Retail Store">متجر تجزئة</h4>
+                            <p data-ar="نظام مراقبة ذكي مع تحليلات" data-en="Smart surveillance with analytics">نظام مراقبة ذكي مع تحليلات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Software Projects -->
+                <div class="project-category">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3 data-ar="حلول البرمجيات" data-en="Software Solutions">حلول البرمجيات</h3>
+                    </div>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h4 data-ar="نظام إدارة المخزون" data-en="Inventory Management">نظام إدارة المخزون</h4>
+                            <p data-ar="تطبيق ويب مخصص للمستودعات" data-en="Custom web app for warehouses">تطبيق ويب مخصص للمستودعات</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="تطبيق جوال للخدمات" data-en="Service Mobile App">تطبيق جوال للخدمات</h4>
+                            <p data-ar="نظام حجز المواعيد والخدمات" data-en="Appointment and service booking system">نظام حجز المواعيد والخدمات</p>
+                        </div>
+                        <div class="project-item">
+                            <h4 data-ar="لوحة تحكم ذكية" data-en="Smart Dashboard">لوحة تحكم ذكية</h4>
+                            <p data-ar="مراقبة أنظمة الطاقة بالذكاء الاصطناعي" data-en="AI-powered energy monitoring">مراقبة أنظمة الطاقة بالذكاء الاصطناعي</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="contact-cta">
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-ar="هل لديك مشروع؟ دعنا نتحدث!" data-en="Have a Project? Let's Talk!">هل لديك مشروع؟ دعنا نتحدث!</h2>
+                <p data-ar="نحن جاهزون لمساعدتك في تحقيق أهدافك. تواصل معنا اليوم!" data-en="We're ready to help you achieve your goals. Contact us today!">نحن جاهزون لمساعدتك في تحقيق أهدافك. تواصل معنا اليوم!</p>
+
+                <div class="cta-buttons">
+                    <a href="tel:+96170748154" class="btn btn-accent btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                    </a>
+                    <a href="https://wa.me/96170748154" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                        <span data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+                <p data-ar="نحن هنا لمساعدتك" data-en="We are here to help you">نحن هنا لمساعدتك</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3 data-ar="معلومات الاتصال" data-en="Contact Information">معلومات الاتصال</h3>
+
+                    <div class="contact-cards">
+                        <a href="tel:+96170748154" class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-ar="الهاتف" data-en="Phone">الهاتف</span>
+                                <span class="contact-card-value">+961 70 748 154</span>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/96170748154" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp">
+                            <div class="contact-card-icon whatsapp">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+                                <span class="contact-card-value">+961 70 748 154</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-card-label" data-ar="الموقع" data-en="Location">الموقع</span>
+                                <span class="contact-card-value" data-ar="كفررمان، لبنان" data-en="Kfar Roummane, Lebanon">كفررمان، لبنان</span>
+                            </div>
+                        </div>
+                    </div>
+
+                        <div class="map-placeholder">
+                            <iframe
+                                src="https://www.google.com/maps?q=33.38511109396505,35.493259142284394&z=18&output=embed"
+                                loading="lazy">
+                            </iframe>
+                        </div>
+
+                    
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h3 data-ar="أرسل رسالة" data-en="Send a Message">أرسل رسالة</h3>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label data-ar="الاسم" data-en="Name">الاسم</label>
+                            <input type="text" name="name" required data-placeholder-ar="أدخل اسمك" data-placeholder-en="Enter your name" placeholder="أدخل اسمك">
+                        </div>
+
+                        <div class="form-group">
+                            <label data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
+                            <input type="tel" name="phone" required data-placeholder-ar="أدخل رقم هاتفك" data-placeholder-en="Enter your phone number" placeholder="أدخل رقم هاتفك">
+                        </div>
+
+                        <div class="form-group">
+                            <label data-ar="الخدمة المطلوبة" data-en="Service Needed">الخدمة المطلوبة</label>
+                            <select name="service" required id="serviceSelect">
+                                <option value="" data-ar="اختر الخدمة" data-en="Select a service">اختر الخدمة</option>
+                                <option value="electronics" data-ar="خدمات الإلكترونيات الصناعية" data-en="Industrial Electronics Services">خدمات الإلكترونيات الصناعية</option>
+                                <option value="accessories" data-ar="الإكسسوارات والمستلزمات الكهربائية" data-en="Accessories & Electrical Supplies">الإكسسوارات والمستلزمات الكهربائية</option>
+                                <option value="solar" data-ar="أنظمة الطاقة الشمسية" data-en="Solar Panels & Systems">أنظمة الطاقة الشمسية</option>
+                                <option value="solarProjects" data-ar="مشاريع طاقة شمسية متكاملة" data-en="Full Solar Projects">مشاريع طاقة شمسية متكاملة</option>
+                                <option value="security" data-ar="أنظمة كاميرات المراقبة" data-en="Security Camera Systems">أنظمة كاميرات المراقبة</option>
+                                <option value="earthing" data-ar="أنظمة التأريض" data-en="Earthing Systems">أنظمة التأريض</option>
+                                <option value="software" data-ar="تطوير البرمجيات" data-en="Software Development">تطوير البرمجيات</option>
+                                <option value="engineering" data-ar="الدعم والإرشاد الهندسي" data-en="Engineering Guidance & Support">الدعم والإرشاد الهندسي</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label data-ar="الرسالة" data-en="Message">الرسالة</label>
+                            <textarea name="message" rows="5" required data-placeholder-ar="اكتب رسالتك هنا..." data-placeholder-en="Write your message here..." placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent btn-lg btn-full">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            <span data-ar="إرسال" data-en="Send Message">إرسال</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <div class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <span class="footer-logo-text" data-ar="سعد للكهرباء الصناعية" data-en="Saad Industrial Electricity">سعد للكهرباء الصناعية</span>
+                    </a>
+                    <p class="footer-desc" data-ar="مؤسسة متخصصة في الكهرباء الصناعية، الطاقة الشمسية، الأنظمة الذكية، والدعم الهندسي." data-en="A professional company specializing in industrial electrical systems, solar energy solutions, security & smart systems.">
+                        مؤسسة متخصصة في الكهرباء الصناعية، الطاقة الشمسية، الأنظمة الذكية، والدعم الهندسي.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                        <li><a href="#about" data-ar="من نحن" data-en="About">من نحن</a></li>
+                        <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
+                        <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <a href="tel:+96170748154">+961 70 748 154</a>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span data-ar="كفررمان، لبنان" data-en="Kfar Roummane, Lebanon">كفررمان، لبنان</span>
+                            
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    <span>&copy; <span id="currentYear"></span></span>
+                    <span data-ar="سعد للكهرباء الصناعية" data-en="Saad Industrial Electricity">سعد للكهرباء الصناعية</span>.
+                    <span data-ar="جميع الحقوق محفوظة" data-en="All rights reserved">جميع الحقوق محفوظة</span>.
+                </p>
+                <div class="footer-social">
+                    <a href="https://wa.me/96170748154" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
